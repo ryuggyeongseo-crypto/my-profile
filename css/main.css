@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
 * {
     margin: 0;
     padding: 0;
@@ -12,8 +12,14 @@ a {
     color: #333;
     text-decoration: none;
 }
-.section1{
-    background-color: #d4d4d4;
+.section1 {
+    background-color: #fdebb8;
+}
+.project2 {
+    background-color: #161d77;
+}
+.project3 {
+    background-color: #fff89a;
 }
 /* 전체 레이아웃 */
 section {
@@ -53,7 +59,7 @@ section {
     display: block;
     transition: all 0.3s;
 }
-.profile-img:hover img{
+.profile-img:hover img {
     transform: scale(1.1);
     filter: blur(1.5px);
     cursor: pointer;
@@ -73,8 +79,18 @@ section {
     padding: 8px 20px;
     color: #fff;
     border-radius: 24px;
-    background: linear-gradient(45deg, #66a1e4, #3c5be2);
-    box-shadow: 3px 3px 10px rgba(68, 116, 250, 0.5);
+    background: linear-gradient(45deg, #f5c27f, #f8a222);
+    box-shadow: 3px 3px 10px rgba(143, 120, 43, 0.5);
+}
+/* project2 더보기 */
+.project2 .btn-view {
+    background: linear-gradient(45deg, #7e91fa, #2f3cf5);
+    box-shadow: 3px 3px 10px rgba(18, 33, 73, 0.5);
+}
+/* project3 더보기 */
+.project3 .btn-view {
+    background: linear-gradient(45deg, #edf57f, #f2f52f);
+    box-shadow: 3px 3px 10px rgba(116, 110, 31, 0.5);
 }
 /* 연락처 */
 .link-contact {
@@ -93,13 +109,37 @@ section {
 .contact li:last-child {
     border: none;
 }
-contact li i{
+contact li i {
     font-size: 14px;
     color: #666;
     text-shadow: 2px 2px 2px #d2d1d1;
 }
-.contact li span{
+.contact li span {
     font-family: "Orbitron", sans-serif;
     font-size: 12px;
     color: #666;
+}
+/* 프로젝트별 링크 */
+.others {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.others a {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #fbff21;
+    opacity: 0.4;
+    filter: saturate(0.7);
+}
+.others a:nth-of-type(1) {
+    background-color: #ffa339;
+}
+.others a:nth-of-type(2) {
+    background-color: #5863f7;
+}
+.others a.on {
+    opacity: 1;
+    filter: saturate(1);
 }
