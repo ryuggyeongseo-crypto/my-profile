@@ -16,10 +16,10 @@ a {
     background-color: #fdebb8;
 }
 .project2 {
-    background-color: #161d77;
+    background-color: #3e405a;
 }
 .project3 {
-    background-color: #fff89a;
+    background-color: #f8f4be;
 }
 /* 전체 레이아웃 */
 section {
@@ -84,12 +84,12 @@ section {
 }
 /* project2 더보기 */
 .project2 .btn-view {
-    background: linear-gradient(45deg, #7e91fa, #2f3cf5);
+    background: linear-gradient(45deg, #3043b1, #2f3cf5);
     box-shadow: 3px 3px 10px rgba(18, 33, 73, 0.5);
 }
 /* project3 더보기 */
 .project3 .btn-view {
-    background: linear-gradient(45deg, #edf57f, #f2f52f);
+    background: linear-gradient(45deg, #faf391, #f0e117);
     box-shadow: 3px 3px 10px rgba(116, 110, 31, 0.5);
 }
 /* 연락처 */
